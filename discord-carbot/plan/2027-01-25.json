@@ -1,0 +1,35 @@
+{
+  "_sugo": "Szerkesztheto: szoveg (max. a config.json max_karakter erteke, alapbol 300), kepek (max. 3 URL), allapot (tervezett / jovahagyott / kihagy), kuldes_ideje (pl. \"18:30\", ures = alapertelmezett). Masik auto: auto_id legyen egy id a cars/*.json-bol, vagy \"\" a sorsolashoz (ilyenkor a szoveg es a kepek is cserelodnek). muvelet: \"masik-auto\" | \"uj-kepek\" (kovetkezo 3 kep) | \"kuldes-most\". Mentes (commit) utan par percen belul feldolgozza.",
+  "sorszam": 16,
+  "nap": "2027-01-25",
+  "allapot": "tervezett",
+  "muvelet": "",
+  "probalkozas": 0,
+  "kikuldve": null,
+  "uzenet_id": null,
+  "auto_id": "peugeot-9x8",
+  "auto_nev": "Peugeot 9X8",
+  "kategoria": "Le Mans",
+  "szoveg": "Peugeot 9X8 (2022) – 2,6 l biturbó V6 + első villanymotor, kb. 680 LE. A Hypercar, amely eredetileg hátsó szárny nélkül versenyzett.",
+  "kepek": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/9/99/Peugeot_9X8_IAA_2023_1X7A0706.jpg/1920px-Peugeot_9X8_IAA_2023_1X7A0706.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "oldal": "https://commons.wikimedia.org/wiki/File:Peugeot_9X8_IAA_2023_1X7A0706.jpg",
+      "szerzo": "Alexander-93 (CC BY-SA 4.0)"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/d4/Peugeot_9X8_arri%C3%A8re.jpg/1920px-Peugeot_9X8_arri%C3%A8re.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "oldal": "https://commons.wikimedia.org/wiki/File:Peugeot_9X8_arri%C3%A8re.jpg",
+      "szerzo": "Jeulis (CC BY-SA 4.0)"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e2/Peugeot_9X8_3_quart-arri%C3%A8re.jpg/1920px-Peugeot_9X8_3_quart-arri%C3%A8re.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "oldal": "https://commons.wikimedia.org/wiki/File:Peugeot_9X8_3_quart-arri%C3%A8re.jpg",
+      "szerzo": "Jeulis (CC BY-SA 4.0)"
+    }
+  ],
+  "kep_offset": 0,
+  "automatikus": false,
+  "hiba": null,
+  "figyelmeztetes": null
+}
