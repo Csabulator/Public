@@ -1,0 +1,35 @@
+{
+  "_sugo": "Szerkesztheto: szoveg (max. a config.json max_karakter erteke, alapbol 300), kepek (max. 3 URL), allapot (tervezett / jovahagyott / kihagy), kuldes_ideje (pl. \"18:30\", ures = alapertelmezett). Masik auto: auto_id legyen egy id a cars/*.json-bol, vagy \"\" a sorsolashoz (ilyenkor a szoveg es a kepek is cserelodnek). muvelet: \"masik-auto\" | \"uj-kepek\" (kovetkezo 3 kep) | \"kuldes-most\". Mentes (commit) utan par percen belul feldolgozza.",
+  "sorszam": 17,
+  "nap": "2027-02-01",
+  "allapot": "tervezett",
+  "muvelet": "",
+  "probalkozas": 0,
+  "kikuldve": null,
+  "uzenet_id": null,
+  "auto_id": "auto-union-type-c",
+  "auto_nev": "Auto Union Type C",
+  "kategoria": "Grand Prix",
+  "szoveg": "Auto Union Type C (1936) – 6,0 l kompresszoros V16, kb. 520 LE, középmotor. Bernd Rosemeyer vele lett Európa-bajnok; áramvonalas változata 400 km/h felett ment.",
+  "kepek": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b0/1936_Auto_Union_Type_C.jpg/1920px-1936_Auto_Union_Type_C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "oldal": "https://commons.wikimedia.org/wiki/File:1936_Auto_Union_Type_C.jpg",
+      "szerzo": "Calreyn88 (CC BY-SA 4.0)"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/1/12/Auto_Union_Type_C.jpg/1920px-Auto_Union_Type_C.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "oldal": "https://commons.wikimedia.org/wiki/File:Auto_Union_Type_C.jpg",
+      "szerzo": "Calreyn88 (CC BY-SA 4.0)"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/c/cf/Audi_Auto_Union_Type_C_%2818371210708%29.jpg/1920px-Audi_Auto_Union_Type_C_%2818371210708%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "oldal": "https://commons.wikimedia.org/wiki/File:Audi_Auto_Union_Type_C_(18371210708).jpg",
+      "szerzo": "emperornie (CC BY-SA 2.0)"
+    }
+  ],
+  "kep_offset": 0,
+  "automatikus": false,
+  "hiba": null,
+  "figyelmeztetes": null
+}
