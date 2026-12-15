@@ -1,0 +1,19 @@
+{
+  "_sugo": "Szerkesztheto: szoveg (max. a config.json max_karakter erteke, alapbol 300), kepek (max. 3 URL), allapot (tervezett / jovahagyott / kihagy), kuldes_ideje (pl. \"18:30\", ures = alapertelmezett). Masik auto: auto_id legyen egy id a cars/*.json-bol, vagy \"\" a sorsolashoz (ilyenkor a szoveg es a kepek is cserelodnek). muvelet: \"masik-auto\" | \"uj-kepek\" (kovetkezo 3 kep) | \"kuldes-most\". Mentes (commit) utan par percen belul feldolgozza.",
+  "sorszam": 19,
+  "nap": "2027-02-15",
+  "allapot": "tervezett",
+  "muvelet": "",
+  "probalkozas": 0,
+  "kikuldve": null,
+  "uzenet_id": null,
+  "auto_id": "porsche-911-gt1-98",
+  "auto_nev": "Porsche 911 GT1-98",
+  "kategoria": "Le Mans",
+  "szoveg": "Porsche 911 GT1-98 (1998) – 3,2 l biturbó boxer-6, kb. 550 LE, szénszálas karosszéria. 1998-ban kettős győzelmet aratott Le Mans-ban.",
+  "kepek": [],
+  "kep_offset": 0,
+  "automatikus": false,
+  "hiba": null,
+  "figyelmeztetes": null
+}

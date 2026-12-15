@@ -1,0 +1,35 @@
+{
+  "_sugo": "Szerkesztheto: szoveg (max. a config.json max_karakter erteke, alapbol 300), kepek (max. 3 URL), allapot (tervezett / jovahagyott / kihagy), kuldes_ideje (pl. \"18:30\", ures = alapertelmezett). Masik auto: auto_id legyen egy id a cars/*.json-bol, vagy \"\" a sorsolashoz (ilyenkor a szoveg es a kepek is cserelodnek). muvelet: \"masik-auto\" | \"uj-kepek\" (kovetkezo 3 kep) | \"kuldes-most\". Mentes (commit) utan par percen belul feldolgozza.",
+  "sorszam": 18,
+  "nap": "2027-02-08",
+  "allapot": "tervezett",
+  "muvelet": "",
+  "probalkozas": 0,
+  "kikuldve": null,
+  "uzenet_id": null,
+  "auto_id": "aston-martin-dbr9",
+  "auto_nev": "Aston Martin DBR9",
+  "kategoria": "GT1",
+  "szoveg": "Aston Martin DBR9 (2005) – 6,0 l V12, kb. 600 LE, szénszálas karosszéria. 2007-ben és 2008-ban is megnyerte a GT1-kategóriát Le Mans-ban.",
+  "kepek": [
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Aston_Martin_DBR9_-10_Gigawave_Motorsport.jpg/1920px-Aston_Martin_DBR9_-10_Gigawave_Motorsport.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "oldal": "https://commons.wikimedia.org/wiki/File:Aston_Martin_DBR9_-10_Gigawave_Motorsport.jpg",
+      "szerzo": "Calreyn88 (CC BY-SA 4.0)"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/d/dc/2006_Aston_Martin_DBR9_2.jpg/1920px-2006_Aston_Martin_DBR9_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "oldal": "https://commons.wikimedia.org/wiki/File:2006_Aston_Martin_DBR9_2.jpg",
+      "szerzo": "Calreyn88 (CC BY-SA 4.0)"
+    },
+    {
+      "url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/7/7b/2006_Aston_Martin_DBR9_1.jpg/1920px-2006_Aston_Martin_DBR9_1.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+      "oldal": "https://commons.wikimedia.org/wiki/File:2006_Aston_Martin_DBR9_1.jpg",
+      "szerzo": "Calreyn88 (CC BY-SA 4.0)"
+    }
+  ],
+  "kep_offset": 0,
+  "automatikus": false,
+  "hiba": null,
+  "figyelmeztetes": null
+}
